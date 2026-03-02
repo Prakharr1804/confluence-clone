@@ -30,7 +30,7 @@ function TiptapEditor({ ydoc, provider, title, setTitle, documentId }: any) {
   const editor = useEditor({
     extensions: [
       StarterKit.configure({
-        history: false,
+        // History extension is managed implicitly by Tiptap/Collaboration
       }),
       Collaboration.configure({
         document: ydoc,
